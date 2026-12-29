@@ -1,1 +1,2 @@
-TikTokLive
+telethon
+python-telegram-bot[webhooks]==21.11
